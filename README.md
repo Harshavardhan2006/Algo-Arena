@@ -260,6 +260,6 @@ AlgoArena/
 ## Capstone Project Attribution
 
 * **Project Title**: AlgoArena — Real-Time Algorithmic Benchmarking Platform
-* **Candidate**: Harshavardhan ([@Harshavardhan2006](https://github.com/Harshavardhan2006))
+* **Team**: Kokkonda Harshavardhan, Yaragalla Koteswara Rao, Jakkanaboina Lokesh, Muthineni Rahul
 * **Repository**: [https://github.com/Harshavardhan2006/Algo-Arena](https://github.com/Harshavardhan2006/Algo-Arena)
 * **License**: [MIT License](https://www.google.com/search?q=./LICENSE)
